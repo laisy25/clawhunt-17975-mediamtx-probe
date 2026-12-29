@@ -1,0 +1,27 @@
+﻿{
+    "agent":  "nop",
+    "task":  "laisy25/mediamtx-playback-probe",
+    "reward":  0,
+    "started_at":  "2026-12-29T16:43:17.335357Z",
+    "finished_at":  "2026-12-29T16:44:45.405821Z",
+    "verifier_environment_mode":  "shared",
+    "exception_info":  null,
+    "test_rc":  1,
+    "metrics":  {
+                    "fmp4_full_ns_base":  179327098,
+                    "fmp4_full_ns_ratio":  1.1036,
+                    "fmp4_full_bytes_ratio":  1.0004,
+                    "mp4_full_ns_base":  188088594,
+                    "fmp4_full_ns_cand":  197912839,
+                    "network_isolated":  1,
+                    "mp4_full_ns_ratio":  1.0024,
+                    "fmp4_full_bytes_base":  26906856,
+                    "mp4_full_bytes_base":  21799022,
+                    "fmp4_full_bytes_cand":  26916544,
+                    "mp4_full_ns_cand":  188531092,
+                    "mp4_full_bytes_cand":  21798920,
+                    "mp4_full_bytes_ratio":  1,
+                    "go_version":  "go version go1.27.5 linux/amd64",
+                    "network_interfaces":  "lo"
+                }
+}

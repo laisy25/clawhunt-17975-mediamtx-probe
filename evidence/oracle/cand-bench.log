@@ -1,0 +1,16 @@
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /list                     --> github.com/bluenviron/mediamtx/internal/playback.(*Server).onList-fm (2 handlers)
+[GIN-debug] GET    /get                      --> github.com/bluenviron/mediamtx/internal/playback.(*Server).onGet-fm (2 handlers)
+goos: linux
+goarch: amd64
+pkg: github.com/bluenviron/mediamtx/internal/playback
+cpu: AMD Ryzen 9 8945HX with Radeon Graphics        
+BenchmarkOnGet/fmp4/full-2         	       5	  57365967 ns/op	 155.58 MB/s	17528888 B/op	  296048 allocs/op
+BenchmarkOnGet/fmp4/seek-2         	       5	  31261943 ns/op	   7.17 MB/s	10555937 B/op	   39607 allocs/op
+BenchmarkOnGet/mp4/full-2          	       5	  55607382 ns/op	 160.37 MB/s	12395467 B/op	  312808 allocs/op
+BenchmarkOnGet/mp4/seek-2          	       5	  13891118 ns/op	  16.12 MB/s	 1402582 B/op	   31438 allocs/op
+PASS
+ok  	github.com/bluenviron/mediamtx/internal/playback	0.862s

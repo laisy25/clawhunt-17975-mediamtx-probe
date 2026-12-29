@@ -1,0 +1,47 @@
+schema_version = "1.4"
+
+[task]
+name = "laisy25/mediamtx-playback-probe"
+version = "0.1.0"
+description = "Harden and speed up MediaMTX fMP4 playback parsing (real upstream fixes #6603 and #6666; bid-stage probe for ClawHunt #17975)."
+authors = [{ name = "laisy25" }]
+keywords = [
+  "performance-engineering",
+  "capacity-engineering",
+  "audio-video",
+  "mediamtx",
+  "fmp4",
+  "go",
+  "expert",
+]
+
+[metadata]
+difficulty = "expert"
+category = "performance-and-capacity-engineering"
+domain = "audio-video-processing"
+upstream_project = "bluenviron/mediamtx"
+upstream_commit = "1e9df73b40be7bdb735c927195253b4aa6e34031"
+upstream_license = "MIT"
+task_id = "clawhunt-17975-mtx-probe"
+license = "MIT (MediaMTX) + MIT (task package) + CC BY 4.0 (docs)"
+estimated_agent_time_minutes = 180
+
+[verifier]
+timeout_sec = 900.0
+environment_mode = "shared"
+user = "root"
+
+[agent]
+timeout_sec = 14400.0
+user = "agent"
+
+[environment]
+build_timeout_sec = 1800.0
+workdir = "/app"
+network_mode = "public"
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+
+[solution]
+env = {}
